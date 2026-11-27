@@ -3,7 +3,7 @@
 **How accurate would each forecasting method have been, on a real company?**
 This agent pulls a public company's reported quarterly results straight from SEC filings, back-tests four forecasting methods over 15 years, and has an AI agent pick the method it would trust for each line, with its reasoning. The output is an accuracy report and a forward forecast.
 
-Built by **Samuel Gonzalez**, Farm Analyst moving into FP&A. Part of a series of finance agents, alongside my Flash Report, Rolling Forecast and GL Anomaly Hunter agents (see my GitHub profile).
+Built by **Samuel Gonzalez**, Farm Analyst. Part of a series of finance agents, alongside my Flash Report, Rolling Forecast and GL Anomaly Hunter agents (see my GitHub profile).
 
 ---
 
